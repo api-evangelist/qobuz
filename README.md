@@ -1,4 +1,4 @@
-# Qobuz (qobuz)
+# Qobuz
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,77 +66,171 @@
 
 Qobuz is a French hi-res audio streaming and download platform founded in 2007 and operated by Xandrie SA. It offers lossless FLAC streaming up to 24-bit/192 kHz and a hi-res download store covering over 100 million tracks across all genres. The Qobuz REST API (v0.2) is a partner-only interface that enables third-party applications — hi-fi hardware manufacturers, DAPs, music players, and streaming integrators — to search the catalog, retrieve album and artist metadata, generate authenticated streaming URLs, manage user playlists and favorites, and process purchases from the hi-res download store. API access requires contacting Qobuz directly at api@qobuz.com to obtain an app_id and app_secret. Consumer subscription plans (Studio Solo, Studio Duo, Studio Family, Sublime) provide the underlying access entitlement; partners and integrators are subject to the Qobuz API Terms of Use governed by French law. The service is deployed across France, Germany, and Canada infrastructure nodes monitored via a public status page.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/qobuz/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/qobuz/refs/heads/main/apis.yml)
+**Areas:** Music Streaming · Hi-Res Audio · FLAC · Lossless Audio · Music Downloads · Catalog Search · Streaming URLs · Music Metadata · Audiophile · France · Music
 
-## Tags
+## Qobuz on APIs.io
 
-- Music Streaming
-- Hi-Res Audio
-- FLAC
-- Lossless Audio
-- Music Downloads
-- Catalog Search
-- Streaming URLs
-- Music Metadata
-- Audiophile
-- France
+Everything profiled for Qobuz is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/qobuz/](https://apis.io/providers/qobuz/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (6)
 
-- **Created:** 2026-06-13
-- **Modified:** 2026-06-13
+- [Qobuz Albums API](https://apis.io/apis/qobuz/qobuz-albums-api/) — Album metadata retrieval and search
+- [Qobuz Artists API](https://apis.io/apis/qobuz/qobuz-artists-api/) — Artist metadata retrieval and search
+- [Qobuz Authentication API](https://apis.io/apis/qobuz/qobuz-authentication-api/) — User login and session management
+- [Qobuz Playlists API](https://apis.io/apis/qobuz/qobuz-playlists-api/) — Playlist retrieval and search
+- [Qobuz Search API](https://apis.io/apis/qobuz/qobuz-search-api/) — Cross-catalog search across all content types
+- [Qobuz Tracks API](https://apis.io/apis/qobuz/qobuz-tracks-api/) — Track metadata, streaming, and download URL generation
 
-## APIs
+### Published properties
 
-### Qobuz Music API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-The Qobuz Music API (v0.2) is a REST interface served at https://www.qobuz.com/api.json/0.2 returning JSON responses. It covers user authentication (email/password or token-based with MD5-hashed credentials plus app_id and app_secret), catalog operations (search albums, artists, tracks, and playlists), detailed metadata retrieval (album/get, artist/get, track/get, playlist/get), streaming and download URL generation (track/getFileUrl with format codes 5=MP3-320, 6=FLAC-CD, 7=FLAC-HiRes-96kHz, 27=FLAC-HiRes-192kHz), and user account management (favorite/getUserFavorites). Request signing for protected endpoints uses an MD5 hash of concatenated path parameters, a timestamp, and the app_secret. Access requires a valid Qobuz subscription (Studio or Sublime) and partner credentials issued by Qobuz.
+#### Agentic access (1)
 
-- **Human URL:** [https://github.com/DJDoubleD/QobuzApiSharp](https://github.com/DJDoubleD/QobuzApiSharp)
-- **Base URL:** `https://www.qobuz.com/api.json/0.2`
+Which operations an agent can call, which act, and which need a human in the loop.
 
-#### Tags
+- [Qobuz Agentic Access](https://apis.io/agentic-access/qobuz/qobuz-agentic-access/)
 
-- Catalog Search
-- Albums
-- Artists
-- Tracks
-- Playlists
-- Streaming URLs
-- Hi-Res Audio
-- User Favorites
-- Authentication
-- Downloads
+#### JSON Schema (4)
 
-#### Properties
+The data models the API reads and writes.
 
-- [OpenAPI](openapi/openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+- [Album](https://apis.io/schemas/qobuz/album/)
+- [Artist](https://apis.io/schemas/qobuz/artist/)
+- [FileUrl](https://apis.io/schemas/qobuz/file-url/)
+- [Track](https://apis.io/schemas/qobuz/track/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Qobuz Context](https://apis.io/jsonld/qobuz/qobuz-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Qobuz API Vocabulary](https://apis.io/vocabularies/qobuz/qobuz-vocabulary/)
+
+#### Examples (4)
+
+Example requests and responses.
+
+- [Album Get Response](https://apis.io/examples/qobuz/album-get-response/)
+- [Track Get Response](https://apis.io/examples/qobuz/track-get-response/)
+- [Track Getfileurl Response](https://apis.io/examples/qobuz/track-getfileurl-response/)
+- [User Login Response](https://apis.io/examples/qobuz/user-login-response/)
+
+#### Collections (12)
+
+Postman and Open Collection request collections.
+
+- [Qobuz Music Albums API](https://apis.io/collections/qobuz/open-qobuz-albums-api/)
+- [Qobuz Music Albums Artists API](https://apis.io/collections/qobuz/open-qobuz-artists-api/)
+- [Qobuz Music Albums Authentication API](https://apis.io/collections/qobuz/open-qobuz-authentication-api/)
+- [Qobuz Music Albums Playlists API](https://apis.io/collections/qobuz/open-qobuz-playlists-api/)
+- [Qobuz Music Albums Search API](https://apis.io/collections/qobuz/open-qobuz-search-api/)
+- [Qobuz Music Albums Tracks API](https://apis.io/collections/qobuz/open-qobuz-tracks-api/)
+- [Qobuz Music Albums API](https://apis.io/collections/qobuz/postman-qobuz-albums-api/)
+- [Qobuz Music Albums Artists API](https://apis.io/collections/qobuz/postman-qobuz-artists-api/)
+- [Qobuz Music Albums Authentication API](https://apis.io/collections/qobuz/postman-qobuz-authentication-api/)
+- [Qobuz Music Albums Playlists API](https://apis.io/collections/qobuz/postman-qobuz-playlists-api/)
+- [Qobuz Music Albums Search API](https://apis.io/collections/qobuz/postman-qobuz-search-api/)
+- [Qobuz Music Albums Tracks API](https://apis.io/collections/qobuz/postman-qobuz-tracks-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Qobuz — jsonschema rules](https://apis.io/rules/qobuz/qobuz-jsonschema-spectral-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Qobuz Authentication](https://apis.io/security/qobuz/qobuz-authentication/)
+- [Qobuz Domain Security](https://apis.io/security/qobuz/qobuz-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Qobuz Plans Pricing](https://apis.io/plans/qobuz/qobuz-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Qobuz Rate Limits](https://apis.io/rate-limits/qobuz/qobuz-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Qobuz Finops](https://apis.io/finops/qobuz/qobuz-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.qobuz.com/)
 - [Documentation](https://github.com/DJDoubleD/QobuzApiSharp)
-- [Documentation](https://pkg.go.dev/github.com/markhc/gobuz)
-- [Terms of Service](http://static.qobuz.com/apps/api/QobuzAPI-TermsofUse.pdf)
-- [Authentication](https://github.com/DJDoubleD/QobuzApiSharp#authentication)
-
-## Common Properties
-
-- [Portal](https://www.qobuz.com/)
-- [Documentation](https://github.com/DJDoubleD/QobuzApiSharp)
-- [Terms of Service](http://static.qobuz.com/apps/api/QobuzAPI-TermsofUse.pdf)
-- [Integration Guidelines](https://static.qobuz.com/apps/api/Qobuz-AppsGuidelines-V1.0.pdf)
-- [Contact](mailto:api@qobuz.com)
-- [Sign Up](https://www.qobuz.com/us-en/music/streaming/offers)
 - [Pricing](https://www.qobuz.com/us-en/music/streaming/offers)
-- [Status Page](https://status.qobuz.com/)
 - [Blog](https://www.qobuz.com/us-en/magazine)
-- [Apps Partners](https://www.qobuz.com/us-en/discover/apps-partners)
-- [LinkedIn](https://www.linkedin.com/company/qobuz/)
-- [Facebook](https://www.facebook.com/Qobuz)
-- [Twitter](https://twitter.com/qobuz)
-- [Git Hub](https://github.com/DJDoubleD/QobuzApiSharp)
-- [Plans](plans/qobuz-plans-pricing.yml)
-- [Rate Limits](rate-limits/qobuz-rate-limits.yml)
-- [Fin Ops](finops/qobuz-finops.yml)
+- [Terms of service](http://static.qobuz.com/apps/api/QobuzAPI-TermsofUse.pdf)
+- [Status](https://status.qobuz.com/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 42.1** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 57.7 |
+| Contract governance | 9.8 |
+| Operational transparency | 28.9 |
+| Developer ergonomics | 34.5 |
+| Access clarity | 42.1 |
+
+**Agent readiness 31.9** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | na |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/qobuz/](https://apis.io/providers/qobuz/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Qobuz: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/qobuz/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
