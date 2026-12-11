@@ -91,13 +91,25 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Qobuz Agentic Access](https://apis.io/agentic-access/qobuz/qobuz-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (16)
 
 The data models the API reads and writes.
 
 - [Album](https://apis.io/schemas/qobuz/album/)
 - [Artist](https://apis.io/schemas/qobuz/artist/)
 - [FileUrl](https://apis.io/schemas/qobuz/file-url/)
+- [Album](https://apis.io/schemas/qobuz/qobuz-album/)
+- [AlbumList](https://apis.io/schemas/qobuz/qobuz-album-list/)
+- [Artist](https://apis.io/schemas/qobuz/qobuz-artist/)
+- [ArtistList](https://apis.io/schemas/qobuz/qobuz-artist-list/)
+- [FileUrl](https://apis.io/schemas/qobuz/qobuz-file-url/)
+- [LoginResponse](https://apis.io/schemas/qobuz/qobuz-login-response/)
+- [Playlist](https://apis.io/schemas/qobuz/qobuz-playlist/)
+- [PlaylistList](https://apis.io/schemas/qobuz/qobuz-playlist-list/)
+- [SearchResults](https://apis.io/schemas/qobuz/qobuz-search-results/)
+- [Track](https://apis.io/schemas/qobuz/qobuz-track/)
+- [TrackList](https://apis.io/schemas/qobuz/qobuz-track-list/)
+- [UserFavorites](https://apis.io/schemas/qobuz/qobuz-user-favorites/)
 - [Track](https://apis.io/schemas/qobuz/track/)
 
 #### JSON-LD (1)
@@ -138,11 +150,12 @@ Postman and Open Collection request collections.
 - [Qobuz Music Albums Search API](https://apis.io/collections/qobuz/postman-qobuz-search-api/)
 - [Qobuz Music Albums Tracks API](https://apis.io/collections/qobuz/postman-qobuz-tracks-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Qobuz — jsonschema rules](https://apis.io/rules/qobuz/qobuz-jsonschema-spectral-rules/)
+- [Qobuz API Rules](https://apis.io/rules/qobuz/qobuz-rules/)
 
 #### Security (2)
 
@@ -182,18 +195,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 42.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 42.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 57.7 |
+| Contract quality | 65.5 |
 | Contract governance | 9.8 |
-| Operational transparency | 28.9 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 34.5 |
-| Access clarity | 42.1 |
+| Access clarity | 42.6 |
 
-**Agent readiness 31.9** — agent-ready
+**Agent readiness 36.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -204,7 +217,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -218,8 +231,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/qobuz/](https://apis.io/providers/qobuz/).
 
